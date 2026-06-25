@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IRONCLAD — Forge Your Limits</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__logo">IRON<span>CLAD</span></div>
+    <ul class="nav__links">
+      <li><a href="#programs">Programs</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#trainers">Trainers</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#pricing" class="btn btn--nav">Join Now</a>
+    <button class="nav__burger" id="burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#programs" class="mobile-link">Programs</a></li>
+      <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+      <li><a href="#trainers" class="mobile-link">Trainers</a></li>
+      <li><a href="#pricing" class="mobile-link">Pricing</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+      <li><a href="#pricing" class="btn btn--full mobile-link">Join Now</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <img
+        src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600&q=80&auto=format&fit=crop"
+        alt="Gym interior with weights"
+        loading="eager"
+        fetchpriority="high"
+      />
+      <div class="hero__overlay"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow">Chennai's Most Brutal Gym</p>
+      <h1 class="hero__title">Forge<br/><em>Your</em><br/>Limits.</h1>
+      <p class="hero__sub">No mirrors. No machines humming pop music.<br/>Just iron, sweat, and results that outlast your excuses.</p>
+      <div class="hero__cta">
+        <a href="#programs" class="btn btn--primary">See Programs</a>
+        <a href="#contact" class="btn btn--ghost">Free Trial →</a>
+      </div>
+    </div>
+    <div class="hero__stats">
+      <div class="stat">
+        <span class="stat__num">12+</span>
+        <span class="stat__label">Years Forging Athletes</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">4,200</span>
+        <span class="stat__label">Members Transformed</span>
+      </div>
+      <div class="stat">
+        <span class="stat__num">24/7</span>
+        <span class="stat__label">Floor Access</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>STRENGTH TRAINING</span><span>·</span>
+      <span>POWERLIFTING</span><span>·</span>
+      <span>HIIT</span><span>·</span>
+      <span>BOXING</span><span>·</span>
+      <span>NUTRITION COACHING</span><span>·</span>
+      <span>RECOVERY</span><span>·</span>
+      <span>STRENGTH TRAINING</span><span>·</span>
+      <span>POWERLIFTING</span><span>·</span>
+      <span>HIIT</span><span>·</span>
+      <span>BOXING</span><span>·</span>
+      <span>NUTRITION COACHING</span><span>·</span>
+      <span>RECOVERY</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- PROGRAMS -->
+  <section class="programs" id="programs">
+    <div class="section-header">
+      <p class="eyebrow">What We Offer</p>
+      <h2>Programs Built<br/>for Real Results</h2>
+    </div>
+    <div class="programs__grid">
+      <div class="program-card" data-index="01">
+        <div class="program-card__img">
+          <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=75&auto=format&fit=crop" alt="HIIT training" loading="lazy" />
+        </div>
+        <div class="program-card__body">
+          <div class="program-card__icon">⚡</div>
+          <h3>HIIT Furnace</h3>
+          <p>45-minute sessions designed to push your metabolic limit. High intensity, zero compromise, maximum afterburn.</p>
+          <ul>
+            <li>Daily 6AM & 7PM batches</li>
+            <li>Group size capped at 12</li>
+            <li>Heart-rate tracked sessions</li>
+          </ul>
+          <a href="#pricing" class="card-link">Enroll →</a>
+        </div>
+      </div>
+      <div class="program-card program-card--accent" data-index="02">
+        <div class="program-card__img">
+          <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=600&q=75&auto=format&fit=crop" alt="Powerlifting barbell" loading="lazy" />
+        </div>
+        <div class="program-card__body">
+          <div class="program-card__icon">🏋️</div>
+          <h3>Iron Foundations</h3>
+          <p>Compound lifts. Proper form. Progressive overload. Everything the big-box gyms skip — taught right from day one.</p>
+          <ul>
+            <li>Barbell / kettlebell focus</li>
+            <li>Weekly 1-on-1 check-ins</li>
+            <li>12-week structured cycle</li>
+          </ul>
+          <a href="#pricing" class="card-link">Enroll →</a>
+        </div>
+      </div>
+      <div class="program-card" data-index="03">
+        <div class="program-card__img">
+          <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?w=600&q=75&auto=format&fit=crop" alt="Boxing training" loading="lazy" />
+        </div>
+        <div class="program-card__body">
+          <div class="program-card__icon">🥊</div>
+          <h3>Combat Conditioning</h3>
+          <p>Boxing-based cardio meets functional strength. You don't need to fight anyone — your body will thank you anyway.</p>
+          <ul>
+            <li>Bag work & pad drills</li>
+            <li>Core & footwork emphasis</li>
+            <li>All fitness levels welcome</li>
+          </ul>
+          <a href="#pricing" class="card-link">Enroll →</a>
+        </div>
+      </div>
+      <div class="program-card" data-index="04">
+        <div class="program-card__img">
+          <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?w=600&q=75&auto=format&fit=crop" alt="Personal training session" loading="lazy" />
+        </div>
+        <div class="program-card__body">
+          <div class="program-card__icon">🧠</div>
+          <h3>Elite 1-on-1</h3>
+          <p>Your goals, your timeline, your coach. Fully personalized programming with dedicated floor time — no distractions.</p>
+          <ul>
+            <li>Custom program design</li>
+            <li>Nutrition plan included</li>
+            <li>Flexible scheduling</li>
+          </ul>
+          <a href="#pricing" class="card-link">Enroll →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT SECTION -->
+  <section class="split-section">
+    <div class="split-section__text">
+      <p class="eyebrow">Why IRONCLAD</p>
+      <h2>We Don't Sell<br/>Motivation.<br/>We Build Discipline.</h2>
+      <p>Motivation fades by Wednesday. At IRONCLAD, we design systems that keep you returning — progressive programming, accountability check-ins, and a community that calls you out when you slack.</p>
+      <p>No gimmicks. No juice bar. Just a well-equipped floor, coaches who know their stuff, and a culture built around showing up.</p>
+      <a href="#contact" class="btn btn--primary">Get a Free Trial</a>
+    </div>
+    <div class="split-section__visual">
+      <div class="split-img-grid">
+        <img class="sig-main" src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?w=700&q=80&auto=format&fit=crop" alt="Athlete lifting heavy" loading="lazy" />
+        <img class="sig-sm" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&q=75&auto=format&fit=crop" alt="Gym equipment rack" loading="lazy" />
+        <img class="sig-sm sig-sm--orange" src="https://images.unsplash.com/photo-1549476464-37392f717541?w=400&q=75&auto=format&fit=crop" alt="Group training class" loading="lazy" />
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="section-header">
+      <p class="eyebrow">Inside IRONCLAD</p>
+      <h2>The Floor Speaks<br/>for Itself</h2>
+    </div>
+    <div class="gallery__grid">
+      <div class="gallery-item gallery-item--tall">
+        <img src="https://images.unsplash.com/photo-1534367610401-9f5ed68180aa?w=800&q=80&auto=format&fit=crop" alt="Gym floor with barbells" loading="lazy" />
+        <div class="gallery-item__label">Main Floor</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=600&q=75&auto=format&fit=crop" alt="Athlete doing pull-ups" loading="lazy" />
+        <div class="gallery-item__label">Functional Zone</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600&q=75&auto=format&fit=crop" alt="Dumbbell rack" loading="lazy" />
+        <div class="gallery-item__label">Free Weights</div>
+      </div>
+      <div class="gallery-item gallery-item--wide">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=900&q=80&auto=format&fit=crop" alt="Group training session" loading="lazy" />
+        <div class="gallery-item__label">Group Classes</div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1584466977773-e625c37cdd50?w=600&q=75&auto=format&fit=crop" alt="Boxing bag training" loading="lazy" />
+        <div class="gallery-item__label">Boxing Area</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRAINERS -->
+  <section class="trainers" id="trainers">
+    <div class="section-header">
+      <p class="eyebrow">The Coaches</p>
+      <h2>People Who've<br/>Done the Work</h2>
+    </div>
+    <div class="trainers__grid">
+      <div class="trainer-card">
+        <div class="trainer-card__photo">
+          <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?w=400&q=80&auto=format&fit=crop&crop=face" alt="Coach Arjun Kumar" loading="lazy" />
+        </div>
+        <div class="trainer-card__info">
+          <h3>Arjun Kumar</h3>
+          <p class="trainer-specialty">Strength & Powerlifting</p>
+          <p>National-level powerlifter. 8 years coaching. Obsessed with technique before tonnage — coached 3 state champions.</p>
+        </div>
+      </div>
+      <div class="trainer-card">
+        <div class="trainer-card__photo">
+          <img src="https://images.unsplash.com/photo-1609899537878-48a8afcb6be4?w=400&q=80&auto=format&fit=crop&crop=face" alt="Coach Priya Menon" loading="lazy" />
+        </div>
+        <div class="trainer-card__info">
+          <h3>Priya Menon</h3>
+          <p class="trainer-specialty">HIIT & Metabolic Conditioning</p>
+          <p>Former competitive sprinter. NASM certified. Her sessions are the ones people warn newcomers about — in a good way.</p>
+        </div>
+      </div>
+      <div class="trainer-card">
+        <div class="trainer-card__photo">
+          <img src="https://images.unsplash.com/photo-1590556409324-aa1d726e5c3c?w=400&q=80&auto=format&fit=crop&crop=face" alt="Coach Ravi Shankar" loading="lazy" />
+        </div>
+        <div class="trainer-card__info">
+          <h3>Ravi Shankar</h3>
+          <p class="trainer-specialty">Boxing & Combat Fitness</p>
+          <p>12-year boxing background. Trains athletes, desk workers, and everyone in between. Footwork nerd, proud of it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="section-header">
+      <p class="eyebrow">Membership</p>
+      <h2>Straightforward Pricing.<br/>No Hidden Fees.</h2>
+    </div>
+    <div class="pricing__grid">
+      <div class="pricing-card">
+        <p class="pricing-card__tier">Starter</p>
+        <div class="pricing-card__price">
+          <span class="price-amount">₹1,499</span>
+          <span class="price-period">/ month</span>
+        </div>
+        <ul class="pricing-card__features">
+          <li>✓ Gym floor access (6AM–10PM)</li>
+          <li>✓ 2 group classes/week</li>
+          <li>✓ Locker room access</li>
+          <li>✓ Free induction session</li>
+          <li class="disabled">✗ Personal coach check-ins</li>
+          <li class="disabled">✗ Nutrition guidance</li>
+        </ul>
+        <a href="#contact" class="btn btn--outline btn--full">Get Started</a>
+      </div>
+      <div class="pricing-card pricing-card--featured">
+        <p class="pricing-card__badge">Most Popular</p>
+        <p class="pricing-card__tier">Iron Member</p>
+        <div class="pricing-card__price">
+          <span class="price-amount">₹2,799</span>
+          <span class="price-period">/ month</span>
+        </div>
+        <ul class="pricing-card__features">
+          <li>✓ 24/7 floor access</li>
+          <li>✓ Unlimited group classes</li>
+          <li>✓ Monthly coach check-in</li>
+          <li>✓ Nutrition log review</li>
+          <li>✓ Guest pass (2/month)</li>
+          <li class="disabled">✗ 1-on-1 sessions</li>
+        </ul>
+        <a href="#contact" class="btn btn--primary btn--full">Join Now</a>
+      </div>
+      <div class="pricing-card">
+        <p class="pricing-card__tier">Elite</p>
+        <div class="pricing-card__price">
+          <span class="price-amount">₹5,999</span>
+          <span class="price-period">/ month</span>
+        </div>
+        <ul class="pricing-card__features">
+          <li>✓ Everything in Iron</li>
+          <li>✓ 8 personal training sessions</li>
+          <li>✓ Custom program design</li>
+          <li>✓ Full nutrition plan</li>
+          <li>✓ Priority class booking</li>
+          <li>✓ Supplement consultation</li>
+        </ul>
+        <a href="#contact" class="btn btn--outline btn--full">Get Started</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="section-header">
+      <p class="eyebrow">Members Say</p>
+      <h2>Real People.<br/>Real Changes.</h2>
+    </div>
+    <div class="testimonials__grid">
+      <div class="testimonial">
+        <p class="testimonial__text">"Joined IRONCLAD after two years of zero progress at a fancy gym. In 4 months I hit my first 100kg squat. The coaching here is actually coaching."</p>
+        <div class="testimonial__author">
+          <div class="author-avatar">SK</div>
+          <div>
+            <strong>Suresh K.</strong>
+            <span>Iron Member, 6 months</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial testimonial--orange">
+        <p class="testimonial__text">"Priya's HIIT class is the reason I stopped making excuses. I dread it before and love myself after, every single time."</p>
+        <div class="testimonial__author">
+          <div class="author-avatar">DM</div>
+          <div>
+            <strong>Deepa M.</strong>
+            <span>Starter Member, 3 months</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial">
+        <p class="testimonial__text">"The 5AM crowd here is unlike anything I've experienced. These people pull each other up. It's not a gym — it's a habit you actually want to keep."</p>
+        <div class="testimonial__author">
+          <div class="author-avatar">VR</div>
+          <div>
+            <strong>Vikram R.</strong>
+            <span>Elite Member, 1 year</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?w=1600&q=80&auto=format&fit=crop" alt="Athlete silhouette" loading="lazy" />
+    <div class="cta-banner__overlay"></div>
+    <div class="cta-banner__content">
+      <h2>Your First Session Is Free.</h2>
+      <p>Show up once. Let the floor convince you.</p>
+      <a href="#contact" class="btn btn--primary">Book Free Trial</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact__inner">
+      <div class="contact__text">
+        <p class="eyebrow">Start Here</p>
+        <h2>Claim Your<br/>Free Trial Session</h2>
+        <p>No credit card. No long-term commitment. Just show up once and see what the floor feels like. We'll take it from there.</p>
+        <div class="contact__details">
+          <div class="contact-item">
+            <span class="ci-icon">📍</span>
+            <span>42, Anna Salai, T. Nagar, Chennai — 600017</span>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📞</span>
+            <span>+91 98400 12345</span>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">🕐</span>
+            <span>Open 5AM – 11PM · 7 days a week</span>
+          </div>
+        </div>
+        <div class="contact__map-thumb">
+          <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?w=600&q=75&auto=format&fit=crop" alt="Gym exterior" loading="lazy" />
+        </div>
+      </div>
+      <form class="contact__form" id="contactForm">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Your name" required />
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" placeholder="+91 XXXXX XXXXX" required />
+        </div>
+        <div class="form-group">
+          <label for="program">Interested In</label>
+          <select id="program">
+            <option value="">Select a program</option>
+            <option>HIIT Furnace</option>
+            <option>Iron Foundations</option>
+            <option>Combat Conditioning</option>
+            <option>Elite 1-on-1</option>
+            <option>Just browsing</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Anything else?</label>
+          <textarea id="message" rows="3" placeholder="Goals, questions, or just say hi"></textarea>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Book Free Trial →</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <div class="nav__logo">IRON<span>CLAD</span></div>
+        <p>Forge Your Limits.<br/>Chennai's hardest gym since 2012.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Programs</h4>
+        <ul>
+          <li><a href="#programs">HIIT Furnace</a></li>
+          <li><a href="#programs">Iron Foundations</a></li>
+          <li><a href="#programs">Combat Conditioning</a></li>
+          <li><a href="#programs">Elite 1-on-1</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#trainers">Our Coaches</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer__social">
+        <h4>Follow the grind</h4>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="X/Twitter">X</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 IRONCLAD Gym. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
